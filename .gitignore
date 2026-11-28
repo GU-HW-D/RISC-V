@@ -1,4 +1,4 @@
-.venv
-.vsg
-.vcd
-.cf
+*.venv
+*.vsg
+*.vcd
+*.cf
