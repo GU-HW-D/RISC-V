@@ -2,3 +2,5 @@
 *.vsg
 *.vcd
 *.cf
+*.txt
+*.toml
